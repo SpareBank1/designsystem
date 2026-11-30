@@ -53,6 +53,30 @@ export const SmalKolonne: Story = {
     ),
 };
 
+export const InstruksSmalKolonne: Story = {
+    args: {
+        ...Standard.args,
+        title: 'Dokumentasjon',
+        infoText:
+            'Siden inntekten din har endret seg, trenger vi dokumentasjon som viser hva du tjener nå.',
+        infoSubText: undefined,
+        uploadTitle: 'Last opp ny arbeidskontrakt eller lønnsbrev her.',
+        uploadSubText: 'PDF-filer, maks 50 MB',
+    },
+    render: args => (
+        <div style={{ maxWidth: '540px' }}>
+            <FileUpload {...args} />
+        </div>
+    ),
+};
+
+export const InstruksMobil: Story = {
+    ...InstruksSmalKolonne,
+    parameters: {
+        viewport: { defaultViewport: 'mobile2' },
+    },
+};
+
 export const WithXHR: Story = {
     args: {
         ...Standard.args,

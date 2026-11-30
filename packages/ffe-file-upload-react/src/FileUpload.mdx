@@ -45,6 +45,14 @@ const files = {
 <Canvas of={FileUploadStories.Standard} />
 <Controls of={FileUploadStories.Standard} />
 
+## Tekst i opplastingsfeltet
+
+`uploadTitle` vises på alle skjermstørrelser. Skriv en instruks som gir mening også på mobil, der man ikke kan dra filer, for eksempel «Last opp ny arbeidskontrakt eller lønnsbrev her.». `uploadMicroText` («eller») vises bare på større skjermer.
+
+Komponenten bytter layout etter bredden den får, ikke vindusbredden. Under 600px stables innholdet, med opplastingsfeltet over fillista.
+
+<Canvas of={FileUploadStories.InstruksSmalKolonne} />
+
 ## Eksempel 
 Her har vi lagt ved et eksempel på kode som kan brukes for å få en fungerende FileUpload.<br/>
 

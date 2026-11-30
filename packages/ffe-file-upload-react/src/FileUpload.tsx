@@ -41,9 +41,9 @@ export interface FileUploadProps<Document> {
     cancelText?: string;
     /** Label for the delete button */
     deleteText?: string;
-    /** Title on the upload-section */
+    /** Title on the upload-section. Shown on all screen sizes, so write an instruction that also makes sense on mobile, where files can't be dragged. */
     uploadTitle: string;
-    /** MicroText on the upload-section */
+    /** MicroText on the upload-section, e.g. "eller". Only shown on larger screens. */
     uploadMicroText: string;
     /** SubText on the upload-section */
     uploadSubText: string;

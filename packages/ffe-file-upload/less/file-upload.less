@@ -2,8 +2,9 @@
 @import (reference) '@sb1/ffe-core/less/typography';
 
 // Layouten følger bredden komponenten får, ikke vinduet.
-// Tittel og «eller» i opplastingsfeltet styres fortsatt av vinduet,
-// fordi de handler om at man kan dra filer, ikke om plass.
+// «eller» i opplastingsfeltet skjules fortsatt på smale vinduer, fordi den
+// handler om at man kan dra filer, ikke om plass. Tittelen er appens egen
+// tekst og vises alltid.
 @file-upload-wide: 600px;
 
 .ffe-file-upload {
@@ -114,11 +115,6 @@
         font-size: var(--ffe-fontsize-h5);
         color: var(--ffe-color-foreground-emphasis);
         margin-bottom: var(--ffe-spacing-xs);
-        display: none;
-
-        @media (min-width: @breakpoint-md) {
-            display: block;
-        }
     }
 
     &__upload-section-microtext {
