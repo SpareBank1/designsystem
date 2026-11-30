@@ -50,7 +50,6 @@
 
     &__file-items-section {
         margin-top: var(--ffe-spacing-sm);
-        line-height: 2.1875rem;
         grid-row: 4;
 
         @container (min-width: @file-upload-wide) {
@@ -61,6 +60,8 @@
         li {
             display: grid;
             grid-template-columns: 1fr;
+            padding: var(--ffe-spacing-sm) 0;
+            border-bottom: 1px solid var(--ffe-color-border-primary-subtle);
         }
     }
 
@@ -149,6 +150,7 @@
         font-size: 0.875rem;
         grid-column: 3;
         grid-row: 1;
+        align-self: center;
         display: flex;
         align-items: center;
 
@@ -224,7 +226,7 @@
     }
 
     &__file-item-stencil-info-filename {
-        .ffe-micro-text();
+        color: var(--ffe-color-foreground-emphasis);
 
         margin-top: var(--ffe-spacing-2xs);
         white-space: nowrap;
@@ -282,7 +284,7 @@
     }
 
     &__file-item-error-filename {
-        .ffe-micro-text();
+        color: var(--ffe-color-foreground-emphasis);
 
         grid-row: 1;
         white-space: nowrap;
@@ -291,7 +293,7 @@
     }
 
     &__file-item-error-message {
-        .ffe-micro-text();
+        .ffe-small-text();
 
         grid-row: 2;
         white-space: nowrap;
