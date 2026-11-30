@@ -77,6 +77,33 @@ export const InstruksMobil: Story = {
     },
 };
 
+export const InstruksMedFiler: Story = {
+    ...InstruksSmalKolonne,
+    args: {
+        ...InstruksSmalKolonne.args,
+        files: {
+            'arbeidskontrakt.pdf': {
+                name: 'arbeidskontrakt.pdf',
+                document: { content: '' },
+            },
+            'lonnsbrev-november.pdf': {
+                name: 'lonnsbrev-november.pdf',
+            },
+            'lonnsslipp.heic': {
+                name: 'lonnsslipp.heic',
+                error: 'Filtypen kan ikke lastes opp',
+            },
+        },
+    },
+};
+
+export const InstruksMedFilerMobil: Story = {
+    ...InstruksMedFiler,
+    parameters: {
+        viewport: { defaultViewport: 'mobile2' },
+    },
+};
+
 export const WithXHR: Story = {
     args: {
         ...Standard.args,
