@@ -89,8 +89,8 @@ export const InstruksMedFiler: Story = {
             'lonnsbrev-november.pdf': {
                 name: 'lonnsbrev-november.pdf',
             },
-            'lonnsslipp.heic': {
-                name: 'lonnsslipp.heic',
+            'lonnsslipp-oktober-2026-skannet-med-mobilkamera.heic': {
+                name: 'lonnsslipp-oktober-2026-skannet-med-mobilkamera.heic',
                 error: 'Filtypen kan ikke lastes opp',
             },
         },
