@@ -1,6 +1,6 @@
 {
     "name": "@sb1/ffe-context-message",
-    "version": "102.0.16",
+    "version": "102.0.17",
     "description": "Messagebox showing non-critical tip or information about a page or product",
     "keywords": [
         "ffe"
@@ -21,10 +21,10 @@
         "test": "npm run lint"
     },
     "dependencies": {
-        "@sb1/ffe-core": "^102.0.16"
+        "@sb1/ffe-core": "^102.0.17"
     },
     "devDependencies": {
-        "@sb1/ffe-buildtool": "^102.0.16"
+        "@sb1/ffe-buildtool": "^102.0.17"
     },
     "publishConfig": {
         "access": "public"
