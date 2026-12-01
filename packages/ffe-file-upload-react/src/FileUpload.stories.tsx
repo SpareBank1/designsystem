@@ -32,6 +32,78 @@ export const Standard: Story = {
     render: args => <FileUpload {...args} />,
 };
 
+export const SmalKolonne: Story = {
+    args: {
+        ...Standard.args,
+        files: {
+            'kontoutskrift-januar.pdf': {
+                name: 'kontoutskrift-januar.pdf',
+                document: { content: '' },
+            },
+            'lonnsslipp.heic': {
+                name: 'lonnsslipp.heic',
+                error: 'Filtypen kan ikke lastes opp',
+            },
+        },
+    },
+    render: args => (
+        <div style={{ maxWidth: '540px' }}>
+            <FileUpload {...args} />
+        </div>
+    ),
+};
+
+export const InstruksSmalKolonne: Story = {
+    args: {
+        ...Standard.args,
+        title: 'Dokumentasjon',
+        infoText:
+            'Siden inntekten din har endret seg, trenger vi dokumentasjon som viser hva du tjener nå.',
+        infoSubText: undefined,
+        uploadTitle: 'Last opp ny arbeidskontrakt eller lønnsbrev her.',
+        uploadSubText: 'PDF-filer, maks 50 MB',
+    },
+    render: args => (
+        <div style={{ maxWidth: '540px' }}>
+            <FileUpload {...args} />
+        </div>
+    ),
+};
+
+export const InstruksMobil: Story = {
+    ...InstruksSmalKolonne,
+    parameters: {
+        viewport: { defaultViewport: 'mobile2' },
+    },
+};
+
+export const InstruksMedFiler: Story = {
+    ...InstruksSmalKolonne,
+    args: {
+        ...InstruksSmalKolonne.args,
+        files: {
+            'arbeidskontrakt.pdf': {
+                name: 'arbeidskontrakt.pdf',
+                document: { content: '' },
+            },
+            'lonnsbrev-november.pdf': {
+                name: 'lonnsbrev-november.pdf',
+            },
+            'lonnsslipp-oktober-2026-skannet-med-mobilkamera.heic': {
+                name: 'lonnsslipp-oktober-2026-skannet-med-mobilkamera.heic',
+                error: 'Filtypen kan ikke lastes opp',
+            },
+        },
+    },
+};
+
+export const InstruksMedFilerMobil: Story = {
+    ...InstruksMedFiler,
+    parameters: {
+        viewport: { defaultViewport: 'mobile2' },
+    },
+};
+
 export const WithXHR: Story = {
     args: {
         ...Standard.args,
