@@ -1,6 +1,6 @@
 {
     "name": "@sb1/ffe-system-message",
-    "version": "102.0.17",
+    "version": "102.0.18",
     "description": "Systemmelding",
     "license": "MIT",
     "author": "SpareBank 1",
@@ -18,10 +18,10 @@
         "test": "npm run lint"
     },
     "dependencies": {
-        "@sb1/ffe-core": "^102.0.17"
+        "@sb1/ffe-core": "^102.0.18"
     },
     "devDependencies": {
-        "@sb1/ffe-buildtool": "^102.0.17"
+        "@sb1/ffe-buildtool": "^102.0.18"
     },
     "publishConfig": {
         "access": "public"

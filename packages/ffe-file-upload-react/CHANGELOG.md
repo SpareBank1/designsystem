@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [102.0.18](https://github.com/SpareBank1/designsystem/compare/v102.0.17...v102.0.18) (2026-12-01)
+
+### Bug Fixes
+
+* **ffe-file-upload:** la layouten følge bredden komponenten får ([f3b83e4](https://github.com/SpareBank1/designsystem/commit/f3b83e42f513172105d5021f855051e2d298ebe4))
+* **ffe-file-upload:** vis hele filnavnet og la rammen sitte jevnt i feltet ([e1bfa97](https://github.com/SpareBank1/designsystem/commit/e1bfa9779a74520ea7c4154906c2e35b39458b63))
+* **ffe-file-upload:** vis tittelen i opplastingsfeltet på mobil ([16c3bbd](https://github.com/SpareBank1/designsystem/commit/16c3bbd6f72ce5b00e61de25e1598834f246d9f1))
+
+
 ## [102.0.17](https://github.com/SpareBank1/designsystem/compare/v102.0.16...v102.0.17) (2026-11-30)
 
 **Note:** Version bump only for package @sb1/ffe-file-upload-react

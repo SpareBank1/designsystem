@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [102.0.18](https://github.com/SpareBank1/designsystem/compare/v102.0.17...v102.0.18) (2026-12-01)
+
+**Note:** Version bump only for package @sb1/ffe-system-message
+
+
+
+
+
 ## [102.0.17](https://github.com/SpareBank1/designsystem/compare/v102.0.16...v102.0.17) (2026-11-30)
 
 **Note:** Version bump only for package @sb1/ffe-system-message
