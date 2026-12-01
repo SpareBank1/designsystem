@@ -35,8 +35,8 @@ npm install @sb1/ffe-file-upload-react
 | `infoSubText` | `string` | Nei | Subtext on the info-section |
 | `cancelText` | `string` | Nei | Label for the cancel button |
 | `deleteText` | `string` | Nei | Label for the delete button |
-| `uploadTitle` | `string` | Ja | Title on the upload-section |
-| `uploadMicroText` | `string` | Ja | MicroText on the upload-section |
+| `uploadTitle` | `string` | Ja | Title on the upload-section. Shown on all screen sizes, so write an instruction that also makes sense on mobile, where files can't be dragged. |
+| `uploadMicroText` | `string` | Ja | MicroText on the upload-section, e.g. "eller". Only shown on larger screens. |
 | `uploadSubText` | `string` | Ja | SubText on the upload-section |
 | `accept` | `string` | Nei | Unique file type specifier that describes a type of file that may be selected by the user, e.g. ".pdf" See MDN for documentation on [Unique file type specifiers](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file#unique_file_type_specifiers) |
 
