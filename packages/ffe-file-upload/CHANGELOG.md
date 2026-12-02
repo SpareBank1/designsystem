@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [102.0.19](https://github.com/SpareBank1/designsystem/compare/v102.0.18...v102.0.19) (2026-12-02)
+
+### Bug Fixes
+
+* **ffe-file-upload:** gi lastestolpen nok kontrast mot bakgrunnen ([74e506f](https://github.com/SpareBank1/designsystem/commit/74e506f60d33568f1a57ac40724bbff95524373f))
+* **ffe-file-upload:** la lastestolpen ligne på ffe-progressbar ([6d74287](https://github.com/SpareBank1/designsystem/commit/6d742878a8c1b5b7ed67511b8f08a059b039ad7f))
+
+
 ## [102.0.18](https://github.com/SpareBank1/designsystem/compare/v102.0.17...v102.0.18) (2026-12-01)
 
 ### Bug Fixes
