@@ -208,10 +208,32 @@
         min-width: 0;
     }
 
+    // Ser ut som ffe-progressbar, men viser bare at noe skjer, ikke hvor
+    // langt det har kommet. Fyllet ligger alltid helt inne i sporet, så
+    // stolpen har nok kontrast også når animasjonen er slått av.
     &__file-item-stencil-info-background {
-        height: 10px;
-        border-radius: 5px;
-        background-color: var(--ffe-color-surface-secondary-default);
+        position: relative;
+        overflow: hidden;
+        height: 0.5rem;
+        border-radius: var(--ffe-g-border-radius);
+        background-color: var(--ffe-color-fill-primary-subtle);
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 40%;
+            border-radius: inherit;
+            background-color: var(--ffe-color-foreground-emphasis);
+            animation: ffe-file-upload-loading 1.2s ease-in-out infinite
+                alternate;
+
+            @media (prefers-reduced-motion: reduce) {
+                animation: none;
+            }
+        }
     }
 
     &__file-item-stencil-info-filename {
@@ -283,5 +305,16 @@
         grid-row: 2;
         min-width: 0;
         overflow-wrap: break-word;
+    }
+}
+
+// Fyllet er 40 % bredt, så 150 % av egen bredde flytter det helt til høyre kant
+@keyframes ffe-file-upload-loading {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(150%);
     }
 }
