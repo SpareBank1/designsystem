@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [102.0.20](https://github.com/SpareBank1/designsystem/compare/v102.0.19...v102.0.20) (2026-12-07)
+
+**Note:** Version bump only for package @sb1/ffe-tables
+
+
+
+
+
 ## [102.0.19](https://github.com/SpareBank1/designsystem/compare/v102.0.18...v102.0.19) (2026-12-02)
 
 **Note:** Version bump only for package @sb1/ffe-tables
