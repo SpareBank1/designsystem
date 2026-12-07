@@ -23,7 +23,7 @@
         "clean": "rm -rf lib"
     },
     "dependencies": {
-        "glob": "^14.0.6"
+        "glob": "^14.0.7"
     },
     "devDependencies": {
         "@types/node": "^25.9.1",
