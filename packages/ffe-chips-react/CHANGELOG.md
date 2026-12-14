@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [102.0.21](https://github.com/SpareBank1/designsystem/compare/v102.0.20...v102.0.21) (2026-12-14)
+
+**Note:** Version bump only for package @sb1/ffe-chips-react
+
+
+
+
+
 ## [102.0.20](https://github.com/SpareBank1/designsystem/compare/v102.0.19...v102.0.20) (2026-12-07)
 
 **Note:** Version bump only for package @sb1/ffe-chips-react
