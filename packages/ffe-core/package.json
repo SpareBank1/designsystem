@@ -42,7 +42,7 @@
         "@sb1/ffe-buildtool": "^102.0.21",
         "case": "^1.6.3",
         "less": "^4.9.1",
-        "postcss": "^8.5.34"
+        "postcss": "^8.5.35"
     },
     "publishConfig": {
         "access": "public"
